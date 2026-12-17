@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="220.0 0.0 720.0 960.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">
+<rect x="220.0" y="0.0" width="720.0" height="960.0" fill="#fff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L10,4L0,8z" fill="#000"/></marker></defs>
+<rect x="335.0" y="20.0" width="170" height="44" rx="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="46.5" text-anchor="middle">Начало</text>
+<path d="M274.0,98.0H590.0L566.0,160.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="125.0" text-anchor="middle">Ввод из JSON: cᵢ, μᵢ, aᵢ, B, P,</text>
+<text x="420" y="142.0" text-anchor="middle">сценарии (Dₛ, pₛ), параметры ГА</text>
+<path d="M250.0,194.0H590.0V256.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="221.0" text-anchor="middle">Чтение и проверка</text>
+<text x="420" y="238.0" text-anchor="middle">исходных данных</text>
+<path d="M420,290.0L550.0,336.0L420,382.0L290.0,336.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="340.5" text-anchor="middle">Данные корректны?</text>
+<path d="M250.0,416.0H590.0V478.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M264.0,416.0V478.0M576.0,416.0V478.0" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="443.0" text-anchor="middle">Генетический алгоритм</text>
+<text x="420" y="460.0" text-anchor="middle">(критерий F_E — мат. ожидание)</text>
+<path d="M250.0,512.0H590.0V574.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M264.0,512.0V574.0M576.0,512.0V574.0" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="539.0" text-anchor="middle">Генетический алгоритм</text>
+<text x="420" y="556.0" text-anchor="middle">(критерий F_G — гарант. результат)</text>
+<path d="M250.0,608.0H590.0V670.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M264.0,608.0V670.0M576.0,608.0V670.0" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="635.0" text-anchor="middle">Расчёт приспособленности для всех</text>
+<text x="420" y="652.0" text-anchor="middle">допустимых (n₁, n₂) — полный перебор</text>
+<path d="M250.0,704.0H590.0V766.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="739.5" text-anchor="middle">Выбор точных минимумов F_E и F_G</text>
+<path d="M274.0,800.0H590.0L566.0,862.0H250.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="827.0" text-anchor="middle">Вывод: графики, results.json,</text>
+<text x="420" y="844.0" text-anchor="middle">таблица результатов в консоль</text>
+<rect x="335.0" y="896.0" width="170" height="44" rx="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="420" y="922.5" text-anchor="middle">Конец</text>
+<path d="M714.0,391.0H910.0L886.0,453.0H690.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="800" y="418.0" text-anchor="middle">Вывод сообщения</text>
+<text x="800" y="435.0" text-anchor="middle">об ошибке</text>
+<rect x="725.0" y="496.0" width="150" height="44" rx="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="800" y="522.5" text-anchor="middle">Конец</text>
+<path d="M420,64.0L420,98.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,160.0L420,194.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,256.0L420,290.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,382.0L420,416.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="428" y="400.0">Да</text>
+<path d="M420,478.0L420,512.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,574.0L420,608.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,670.0L420,704.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,766.0L420,800.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M420,862.0L420,896.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M550.0,336.0L800,336.0L800,391.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="560.0" y="328.0">Нет</text>
+<path d="M800,453.0L800,496.0" fill="none" stroke="#000" stroke-width="1.4" marker-end="url(#a)"/>
+</svg>
